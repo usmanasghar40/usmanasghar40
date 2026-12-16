@@ -13,12 +13,10 @@ from Université Claude Bernard Lyon 1, and I am open to **CDI and CDD roles in 
 
 ![Pipeline: note, de-identification, section detection, BiomedBERT and rules, RxNorm linking, structured record](assets/thesis-pipeline.svg)
 
-| | |
-|---|---|
-| Result | macro F1 **0.531 → 0.777** against a terminology baseline, on the fields that baseline reported |
-| Data | BiomedBERT span model fine-tuned on 601 hand-labelled spans from 120 notes |
-| Evaluation | five-fold cross-validation, out-of-corpus notes and a leakage check |
-| Engineering | runs entirely locally with no cloud service; 200+ automated tests |
+- **Result:** macro F1 **0.531 → 0.777** against a terminology baseline, on the fields that baseline reported
+- **Model:** BiomedBERT span model fine-tuned on 601 hand-labelled spans from 120 notes
+- **Evaluation:** five-fold cross-validation, out-of-corpus notes and a leakage check
+- **Engineering:** runs entirely locally with no cloud service, with 200+ automated tests
 
 The code stays private under a data-use agreement. I am glad to walk through the design.
 
