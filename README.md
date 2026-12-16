@@ -7,7 +7,7 @@ LLM applications, and the APIs around them. I hold an MSc in Data and Intelligen
 from Université Claude Bernard Lyon 1, and I am open to **CDI and CDD roles in France**
 (Lyon or Grenoble preferred).
 
-[LinkedIn](https://www.linkedin.com/in/muhammad-usman-asgher-830943187/) · [sidhujutt6568@gmail.com](mailto:sidhujutt6568@gmail.com)
+[Portfolio website](https://usmanasghar40.github.io) · [LinkedIn](https://www.linkedin.com/in/muhammad-usman-asgher-830943187/) · [sidhujutt6568@gmail.com](mailto:sidhujutt6568@gmail.com)
 
 ## Master's thesis: structured data from allergy consultation notes
 
