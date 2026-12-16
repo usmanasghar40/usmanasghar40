@@ -9,7 +9,8 @@
 <a href="mailto:sidhujutt6568@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" width="170" alt="Email me"></picture></a>
 </p>
 
-I hold an MSc in Data and Intelligence for Smart Systems from Université Claude Bernard Lyon 1. I have built
+I hold a **Master's degree (MSc) in Data and Intelligence for Smart Systems** from
+**Université Claude Bernard Lyon 1**. I have built
 machine learning and AI software since 2021, for a clinic, a company in Dubai and clients on Upwork.
 I am **open to CDI and CDD roles in France** (Lyon or Grenoble preferred).
 
@@ -17,11 +18,17 @@ I am **open to CDI and CDD roles in France** (Lyon or Grenoble preferred).
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/numbers-dark.svg"><img src="assets/numbers-light.svg" width="840" alt="49 Upwork contracts, 25+ ML projects at TVD, thesis macro F1 0.531 to 0.777, thesis grade 18.01/20, 15 public repositories"></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-path-dark.svg"><img src="assets/h-path-light.svg" width="840" alt="Where I have worked"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-path-dark.svg"><img src="assets/h-path-light.svg" width="840" alt="Studies and work"></picture>
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="840" alt="Timeline of studies and jobs from 2018 to 2026"></picture>
 </p>
+
+### Master's in Data and Intelligence for Smart Systems · Université Claude Bernard Lyon 1
+`Sep 2025 to Oct 2026` `14.57/20` `thesis 18.01/20, the highest internship grade in the cohort`
+
+- Machine learning, deep learning, generative AI and LLMs, computer vision, data processing and cloud computing
+- Master's thesis: privacy-preserving clinical NLP for allergy and exposure phenotyping
 
 ### Clinical NLP Researcher · Integrative Immunity Health System, USA
 `Apr 2026 to Sep 2026` `Master's thesis` `remote`
