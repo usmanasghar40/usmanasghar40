@@ -53,6 +53,9 @@ Delivered through Upwork since 2021. The code belongs to the clients, so it is n
 - The backend behind an iOS and Android AI chatbot
 - Large language models and agents inside a client's NLP product
 - A custom AI assistant built around one company's content
+- RAG applications and chatbots that connect language models to structured and unstructured knowledge bases
+- A GPT-4 therapeutic assistant with controlled, careful responses
+- AI agents deployed to the cloud with AWS, Docker and FastAPI
 - An AI book writer that produces a full book from a title
 
 **Data science and machine learning**
@@ -63,6 +66,20 @@ Delivered through Upwork since 2021. The code belongs to the clients, so it is n
 - Marketing workflows across Zapier, n8n and Klaviyo
 - Healthcare market data collected, mined and analysed for a research client
 - A Python ETL that turns Jira Service Desk data into reports
+
+## Industry work: TVD IT Technology, Dubai, 2022 to 2024
+
+Data scientist on more than 25 machine learning projects. The code belongs to the company.
+
+- A data quality management system that improved consistency and accuracy by 27%
+- Revenue forecasting and demand planning (Prophet, ARIMA, XGBoost)
+- Risk scoring and decision support, explained with SHAP (scikit-learn, XGBoost)
+- Fraud detection with anomaly detection
+- Processing of high-volume streaming data with Apache Spark
+
+## Bachelor's final-year project
+
+**Online assisted sleeves for post-stroke and accident physiotherapy treatment**, Islamia University of Bahawalpur. Graded A+.
 
 ## Experience
 
