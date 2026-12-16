@@ -24,11 +24,45 @@ The code stays private under a data-use agreement. I am glad to walk through the
 
 | Project | What it is | Built with | Checks |
 |---|---|---|---|
-| [**MetaOntoSync**](https://github.com/usmanasghar40/metaontosync) | Ontology registry: harvests public catalogues, tracks changes between runs, serves an API and search page | Python, FastAPI, SQLAlchemy, SPARQL | [![tests](https://github.com/usmanasghar40/metaontosync/actions/workflows/tests.yml/badge.svg)](https://github.com/usmanasghar40/metaontosync/actions) |
-| [**OAI-PMH backend**](https://github.com/usmanasghar40/openaire-compliant-metadata-harvesting-backend) | Lets OpenAIRE and other harvesters collect a repository's metadata | Ruby on Rails, XML, Docker | [![tests](https://github.com/usmanasghar40/openaire-compliant-metadata-harvesting-backend/actions/workflows/tests.yml/badge.svg)](https://github.com/usmanasghar40/openaire-compliant-metadata-harvesting-backend/actions) |
+| [**LLM job agent**](https://github.com/usmanasghar40/llm-job-agent) | Scores job offers, drafts the letter and sends nothing without approval on Telegram | Python, OpenAI API, SQLite, Docker | [![tests](https://github.com/usmanasghar40/llm-job-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/usmanasghar40/llm-job-agent/actions) |
+| [**Word embeddings, EN and FR**](https://github.com/usmanasghar40/en-fr-word-embeddings) | Compares and aligns embeddings; language identification at 0.99 macro F1 | gensim, scikit-learn, NLTK | notebook |
+| [**MetaOntoSync**](https://github.com/usmanasghar40/metaontosync) | Ontology registry that harvests public catalogues and tracks changes | FastAPI, SQLAlchemy, SPARQL | [![tests](https://github.com/usmanasghar40/metaontosync/actions/workflows/tests.yml/badge.svg)](https://github.com/usmanasghar40/metaontosync/actions) |
 | [**Efficient CNN benchmark**](https://github.com/usmanasghar40/efficient-cnn-edge-benchmarking) | A small CNN about 7x faster and over 100x smaller than ResNet-18, for 3 points of accuracy | PyTorch | [![tests](https://github.com/usmanasghar40/efficient-cnn-edge-benchmarking/actions/workflows/tests.yml/badge.svg)](https://github.com/usmanasghar40/efficient-cnn-edge-benchmarking/actions) |
-| [**Biotic resistance explorer**](https://usmanasghar40.github.io/ecoaire-biotic-resistance/) | Live comparison of how three ecology studies test one hypothesis, traced to page and figure | JavaScript | [live demo](https://usmanasghar40.github.io/ecoaire-biotic-resistance/) |
-| [**Digital Marital Trust**](https://github.com/usmanasghar40/BlockChain-Marriage) | Two-person ETH vault with a timelock and a soulbound NFT, verified on Sepolia | Solidity, Hardhat, React, TypeScript | [![ci](https://github.com/usmanasghar40/BlockChain-Marriage/actions/workflows/ci.yml/badge.svg)](https://github.com/usmanasghar40/BlockChain-Marriage/actions) |
+| [**OAI-PMH backend**](https://github.com/usmanasghar40/openaire-compliant-metadata-harvesting-backend) | Lets OpenAIRE and other harvesters collect a repository's metadata | Ruby on Rails, Docker | [![tests](https://github.com/usmanasghar40/openaire-compliant-metadata-harvesting-backend/actions/workflows/tests.yml/badge.svg)](https://github.com/usmanasghar40/openaire-compliant-metadata-harvesting-backend/actions) |
+| [**Biotic resistance explorer**](https://usmanasghar40.github.io/ecoaire-biotic-resistance/) | How three ecology studies test one hypothesis, traced to page and figure | JavaScript | [live demo](https://usmanasghar40.github.io/ecoaire-biotic-resistance/) |
+| [**Digital Marital Trust**](https://github.com/usmanasghar40/BlockChain-Marriage) | Two-person ETH vault with a timelock and a soulbound NFT, verified on Sepolia | Solidity, Hardhat, React | [![ci](https://github.com/usmanasghar40/BlockChain-Marriage/actions/workflows/ci.yml/badge.svg)](https://github.com/usmanasghar40/BlockChain-Marriage/actions) |
+
+**More code**
+
+- [Motion transfer](https://github.com/usmanasghar40/DeepAnimDance): pose-guided image generation with neural and GAN generators (team coursework, PyTorch)
+- [Computer vision fundamentals](https://github.com/usmanasghar40/computer-vision-fundamentals): calibration, features, segmentation and video with OpenCV
+- [Pose detection](https://github.com/usmanasghar40/pose-detection): 33 body landmarks on a photo with MediaPipe
+- [Reward modelling](https://github.com/usmanasghar40/Preference-Based-Reward-Modeling-with-DistilRoBERTa): pairwise-preference training loop for a DistilRoBERTa scorer (academic)
+- [ETH wallet dashboard](https://github.com/usmanasghar40/eth-wallet-dashboard): balance and transaction history on Sepolia with MetaMask
+- [Data science coursework](https://github.com/usmanasghar40/data-science-coursework): stock analysis, house price prediction, SHAP
+- [Real-time web exercises](https://github.com/usmanasghar40/realtime-web-exercises): chat apps and clients with Flask and Socket.IO
+
+## Client work
+
+Delivered through Upwork since 2021. The code belongs to the clients, so it is not published.
+
+**AI and LLM applications**
+- An AI application on the OpenAI API, extended with new features over almost two years
+- AI app development for a founder over two years
+- An LLM content module inside a hotel-operations SaaS, with two model providers and a token budget
+- The backend behind an iOS and Android AI chatbot
+- Large language models and agents inside a client's NLP product
+- A custom AI assistant built around one company's content
+- An AI book writer that produces a full book from a title
+
+**Data science and machine learning**
+- Bayesian, multivariate and time-series statistics for a health-tracking app
+- Time-series clustering, and a regression model tuned to lower its error
+
+**Automation and data pipelines**
+- Marketing workflows across Zapier, n8n and Klaviyo
+- Healthcare market data collected, mined and analysed for a research client
+- A Python ETL that turns Jira Service Desk data into reports
 
 ## Experience
 
