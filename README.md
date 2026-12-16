@@ -11,10 +11,7 @@ from Université Claude Bernard Lyon 1, and I am open to **CDI and CDD roles in 
 
 ## Master's thesis: structured data from allergy consultation notes
 
-```mermaid
-flowchart LR
-    N[Consultation<br/>note] --> D[De-identification] --> S[Section<br/>detection] --> E[Fine-tuned BiomedBERT<br/>+ rules] --> L[RxNorm<br/>linking] --> J[Symptoms, triggers,<br/>treatments, advice,<br/>seasonality] --> A[FastAPI]
-```
+![Pipeline: note, de-identification, section detection, BiomedBERT and rules, RxNorm linking, structured record](assets/thesis-pipeline.svg)
 
 | | |
 |---|---|
