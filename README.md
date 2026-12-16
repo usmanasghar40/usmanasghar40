@@ -46,6 +46,12 @@ I am **open to CDI and CDD roles in France** (Lyon or Grenoble preferred).
 - Risk scoring and decision support, explained with SHAP
 - Fraud detection with anomaly detection
 - High-volume streaming data with Apache Spark
+- A real-time chat application with WebSocket support
+- A sentiment analysis tool based on natural language processing
+- An AI voice assistant for enterprise workflows
+- A real-time dynamic pricing engine that uses road traffic data
+- A SaaS platform for workflow automation
+- A healthcare appointment scheduling system
 
 ### Private tutor
 High-school mathematics and computer programming, one to one and in small groups.
