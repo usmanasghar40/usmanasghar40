@@ -3,7 +3,6 @@
 </p>
 
 <p align="center">
-<a href="https://usmanasghar40.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><img src="assets/btn-site-light.svg" width="170" alt="Portfolio website"></picture></a>
 <a href="https://www.linkedin.com/in/muhammad-usman-asgher-830943187/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" width="170" alt="LinkedIn"></picture></a>
 <a href="https://www.upwork.com/freelancers/~010107caa9e970e1e9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-upwork-dark.svg"><img src="assets/btn-upwork-light.svg" width="170" alt="Upwork profile"></picture></a>
 <a href="mailto:sidhujutt6568@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" width="170" alt="Email me"></picture></a>
@@ -66,7 +65,7 @@ High-school mathematics and computer programming, one to one and in small groups
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg"><img src="assets/h-projects-light.svg" width="840" alt="Selected projects"></picture>
 
 <p align="center">
-<a href="https://usmanasghar40.github.io/work/clinical-nlp/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-thesis-dark.svg"><img src="assets/card-thesis-light.svg" width="410" alt="Notes into structured data: Allergy consultation notes to symptoms, triggers and treatments. Macro F1 0.531 to 0.777, running entirely locally."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-thesis-dark.svg"><img src="assets/card-thesis-light.svg" width="410" alt="Notes into structured data: Allergy consultation notes to symptoms, triggers and treatments. Macro F1 0.531 to 0.777, running entirely locally."></picture>
 <a href="https://github.com/usmanasghar40/llm-job-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agent-dark.svg"><img src="assets/card-agent-light.svg" width="410" alt="An agent that asks first: Scores job offers, drafts the letter and sends nothing without my approval on Telegram."></picture></a>
 <a href="https://github.com/usmanasghar40/en-fr-word-embeddings"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-embeddings-dark.svg"><img src="assets/card-embeddings-light.svg" width="410" alt="Word embeddings, aligned: Compares and aligns embeddings in two languages; language identification at 0.99 macro F1."></picture></a>
 <a href="https://github.com/usmanasghar40/efficient-cnn-edge-benchmarking"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cnn-dark.svg"><img src="assets/card-cnn-light.svg" width="410" alt="A CNN small enough: About 7x faster and over 100x smaller than ResNet-18 on CIFAR-10, for 2.6 points of accuracy."></picture></a>
@@ -102,7 +101,6 @@ The code stays private under a data-use agreement. I am glad to walk through the
 | [Reward modelling](https://github.com/usmanasghar40/Preference-Based-Reward-Modeling-with-DistilRoBERTa) | Pairwise-preference training loop (academic) | DistilRoBERTa | |
 | [Data science coursework](https://github.com/usmanasghar40/data-science-coursework) | Stock analysis, house prices, SHAP | Python | |
 | [Real-time web exercises](https://github.com/usmanasghar40/realtime-web-exercises) | Chat apps and clients | Flask, Socket.IO | |
-| [Portfolio website](https://github.com/usmanasghar40/usmanasghar40.github.io) | [usmanasghar40.github.io](https://usmanasghar40.github.io), with an NER demo that runs in the browser | Next.js, Transformers.js | built files |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-private-dark.svg"><img src="assets/h-private-light.svg" width="840" alt="Built in private"></picture>
 
